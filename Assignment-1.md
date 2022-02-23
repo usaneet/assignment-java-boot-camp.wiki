@@ -22,4 +22,11 @@ Assignment 1 - shopping flow
 1. order a product
 2. get an order's invoice
 
-
+## Entity design
+1. Product
+2. Brand
+3. Seller
+4. Shopping cart
+5. Customer
+6. Shipping address
+7. Invoice
