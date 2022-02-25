@@ -29,4 +29,5 @@ Assignment 1 - shopping flow
 4. Shopping cart
 5. Customer
 6. Shipping address
-7. Invoice
+7. Payment
+8. Invoice
